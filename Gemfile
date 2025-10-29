@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 # Railsのバージョンをそのまま
-gem "rails", "6.1.4"
+gem "rails", "8.1.1"
 
 # propshaftのバージョンを6.1.xに合わせる
 
